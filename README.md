@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/kikilui7676-cmyk/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/rank.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
 [![reward](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/kikilui7676-cmyk/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/reward.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
 
-A quantum computer defends its bug report: one funny line about superposition, observation, and whose fault the crash really is.
+A quantum computer remembers being a genius for 40 microseconds — until the fridge sneezed.
 
 ## Run it
 
